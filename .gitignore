@@ -1,0 +1,7 @@
+/build/
+/C/build/
+/C/parallel_vision
+/results/
+/overlay.png
+/CMakeUserPresets.json
+/compile_commands.json
